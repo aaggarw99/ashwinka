@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { ContentWrapper } from "@/components/content-wrapper"
@@ -61,9 +62,11 @@ export function WorkExperience() {
                     <CardDescription className="text-base font-medium text-accent">{exp.company}</CardDescription>
                   </div>
                   <div className="flex-shrink-0">
-                    <img
+                    <Image
                       src={exp.logo || "/placeholder.svg"}
                       alt={`${exp.company} logo`}
+                      width={120}
+                      height={40}
                       className="h-10 w-auto object-contain opacity-80"
                     />
                   </div>

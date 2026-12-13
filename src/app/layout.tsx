@@ -14,11 +14,35 @@ const raleway = Raleway({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ashwinka.com"),
   title: "Ashwin Aggarwal - Software Engineer",
-  description: "Portfolio of Ashwin Aggarwal, Software Engineer",
-  generator: "v0.app",
+  description:
+    "Personal website of Ashwin Aggarwal, Software Engineer at Waymo working on Simulation Realism, World Models & Evaluation.",
   icons: {
-    icon: '/favicon.png',
+    icon: "/favicon.png",
+  },
+  openGraph: {
+    title: "Ashwin Aggarwal - Software Engineer",
+    description:
+      "Software Engineer at Waymo working on generative world models, synthetic sensor simulation, and large-scale ML systems.",
+    url: "https://ashwinka.com",
+    siteName: "Ashwin Aggarwal",
+    images: [
+      {
+        url: "/headshot_closeup.png",
+        width: 800,
+        height: 800,
+        alt: "Ashwin Aggarwal",
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Ashwin Aggarwal - Software Engineer",
+    description:
+      "Software Engineer at Waymo working on generative world models, synthetic sensor simulation, and large-scale ML systems.",
+    images: ["/headshot_closeup.png"],
   },
 }
 

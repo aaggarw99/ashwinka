@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { ContentWrapper } from "@/components/content-wrapper"
@@ -35,7 +36,7 @@ const research = [
     labUrl: "https://knowledgelab.org/",
     period: "2017 - 2019", 
     description:
-      "Researched geo-spatial relationships between paper authorship references and physical locations of the authors. Analyzed AWS spot-instance pricing trends. Contributed to matminter, open-source python library for material science data analysis.",
+      "Researched geo-spatial relationships between paper authorship references and physical locations of the authors. Analyzed AWS spot-instance pricing trends. Contributed to matminer, an open-source Python library for materials science data analysis.",
     technologies: ["Python", "pandas", "numpy", "AWS", "matplotlib", "matminer"],
     logo: "/uchicago-logo.png",
   },
@@ -74,9 +75,11 @@ export function ResearchSection() {
                     </CardDescription>
                   </div>
                   <div className="flex-shrink-0">
-                    <img
+                    <Image
                       src={item.logo || "/placeholder.svg"}
                       alt={`${item.lab} logo`}
+                      width={120}
+                      height={40}
                       className="h-10 w-auto object-contain opacity-80"
                     />
                   </div>

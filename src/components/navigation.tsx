@@ -47,21 +47,22 @@ export function Navigation() {
       isVisible ? 'translate-y-0' : '-translate-y-full'
     }`}>
       <ContentWrapper>
-        <nav className="bg-primary/95 backdrop-blur-sm border border-border rounded-full px-3 sm:px-6 py-2 sm:py-3 shadow-lg w-fit mx-auto">
-          <div className="flex items-center justify-center gap-2 sm:gap-6">
+        <nav className="bg-primary/95 backdrop-blur-sm border border-border rounded-full px-2 sm:px-5 py-2 sm:py-2.5 shadow-lg w-fit mx-auto">
+          <div className="flex items-center justify-center gap-1 sm:gap-4">
             <Button 
               variant="ghost" 
               size="sm" 
               onClick={() => scrollToSection('hero')}
-              className="text-primary-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 ease-in-out rounded-full px-2 sm:px-4 py-1 sm:py-2 cursor-pointer"
+              aria-label="Home"
+              className="text-primary-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 ease-in-out rounded-full px-2 sm:px-3 py-1 sm:py-2 cursor-pointer"
             >
-              <Home className="w-3 h-3 sm:w-4 sm:h-4" />
+              <Home className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             </Button>
             <Button 
               variant="ghost" 
               size="sm" 
               onClick={() => scrollToSection('work')}
-              className="text-primary-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 ease-in-out rounded-full px-2 sm:px-4 py-1 sm:py-2 cursor-pointer text-xs sm:text-sm"
+              className="text-primary-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 ease-in-out rounded-full px-2 sm:px-3 py-1 sm:py-2 cursor-pointer text-xs sm:text-sm"
             >
               Work
             </Button>
@@ -69,17 +70,35 @@ export function Navigation() {
               variant="ghost" 
               size="sm" 
               onClick={() => scrollToSection('research')}
-              className="text-primary-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 ease-in-out rounded-full px-2 sm:px-4 py-1 sm:py-2 cursor-pointer text-xs sm:text-sm"
+              className="text-primary-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 ease-in-out rounded-full px-2 sm:px-3 py-1 sm:py-2 cursor-pointer text-xs sm:text-sm"
             >
               Research
             </Button>
             <Button 
               variant="ghost" 
               size="sm" 
+              onClick={() => scrollToSection('projects')}
+              className="text-primary-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 ease-in-out rounded-full px-2 sm:px-3 py-1 sm:py-2 cursor-pointer text-xs sm:text-sm"
+            >
+              Projects
+            </Button>
+            <Button 
+              variant="ghost" 
+              size="sm" 
               onClick={() => scrollToSection('contact')}
-              className="text-primary-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 ease-in-out rounded-full px-2 sm:px-4 py-1 sm:py-2 cursor-pointer text-xs sm:text-sm"
+              className="text-primary-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 ease-in-out rounded-full px-2 sm:px-3 py-1 sm:py-2 cursor-pointer text-xs sm:text-sm"
             >
               Contact
+            </Button>
+            <Button 
+              asChild
+              variant="ghost" 
+              size="sm" 
+              className="text-primary-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 ease-in-out rounded-full px-2 sm:px-3 py-1 sm:py-2 cursor-pointer text-xs sm:text-sm"
+            >
+              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                Resume
+              </a>
             </Button>
           </div>
         </nav>
