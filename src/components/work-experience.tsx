@@ -5,17 +5,17 @@ import { ContentWrapper } from "@/components/content-wrapper"
 const experiences = [
   {
     title: "Software Engineer",
-    company: "Waymo",
+    company: "Waymo • Simulation Realism, World Models & Evaluation",
     period: "September 2025 - Present",
     description:
-      "Software Engineer at Waymo on the Simulation Realism team, working to enhance the fidelity of virtual environments and vehicle behavior models to better reflect real-world driving scenarios.",
-    technologies: ["React", "Node.js", "AWS", "TypeScript"],
+      "Building generative world models, multi-view video diffusion, and cross-modal camera-to-LiDAR synthesis to power synthetic data flywheels and perception retraining. Architecting closed-loop evaluation pipelines, kinematic fidelity gates, autonomous agent fleets, and 3D simulation visualization infrastructure.",
+    technologies: ["Python", "C++", "PyTorch", "Video Diffusion", "World Models", "3D LiDAR", "TypeScript", "Spanner"],
     logo: "/waymo-logo.png",
   },
   {
     title: "Software Engineer",
     company: "Salesforce • Health Cloud",
-    period: "July 2023 - August 2025",
+    period: "July 2023 - September 2025",
     description:
       "Led full-stack development of Intelligent Appointment Management, architected GenAI products, and built FHIR-compliant middleware for EHR integration.",
     technologies: ["JS", "Java", "TypeScript", "LWC", "Splunk", "Argus"],
