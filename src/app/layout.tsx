@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     "Personal website of Ashwin Aggarwal, Software Engineer at Waymo working on Simulation Realism, World Models & Evaluation.",
   icons: {
     icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
   },
   openGraph: {
     title: "Ashwin Aggarwal - Software Engineer",
