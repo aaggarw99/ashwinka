@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -28,7 +29,7 @@ const projects = [
 
 export function ProjectsSection() {
   return (
-    <section className="py-20 bg-card">
+    <section id="projects" className="py-20 bg-card">
       <ContentWrapper>
         <div className="flex items-center gap-4 mb-12">
           <h2 className="text-4xl font-sans text-balance whitespace-nowrap">Side Projects</h2>
@@ -37,11 +38,13 @@ export function ProjectsSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {projects.map((project, index) => (
             <Card key={index} className="bg-background border-border overflow-hidden hover:shadow-lg transition-shadow pt-0">
-              <div className="aspect-[16/9] bg-muted h-48">
-                <img
+              <div className="relative aspect-[16/9] bg-muted h-48 w-full">
+                <Image
                   src={project.image || "/placeholder.svg"}
                   alt={project.title}
-                  className="w-full h-full object-cover"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
                 />
               </div>
               <CardHeader>

@@ -2,7 +2,6 @@
 
 import { ContentWrapper } from "@/components/content-wrapper"
 import { useState } from "react"
-import { Music } from "lucide-react"
 
 export function Footer() {
   const [isModalOpen, setIsModalOpen] = useState(false)
