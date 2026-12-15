@@ -32,7 +32,7 @@ export function ProjectsSection() {
     <section id="projects" className="py-20 bg-card">
       <ContentWrapper>
         <div className="flex items-center gap-4 mb-12">
-          <h2 className="text-4xl font-sans text-balance whitespace-nowrap">Side Projects</h2>
+          <h2 className="text-3xl sm:text-4xl font-sans text-balance sm:whitespace-nowrap">Side Projects</h2>
           <div className="flex-1 h-px bg-border"></div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
