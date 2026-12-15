@@ -46,7 +46,7 @@ export function WorkExperience() {
     <section id="work" className="py-20">
       <ContentWrapper>
         <div className="flex items-center gap-4 mb-12">
-          <h2 className="text-4xl font-sans text-balance whitespace-nowrap">Work Experience</h2>
+          <h2 className="text-3xl sm:text-4xl font-sans text-balance sm:whitespace-nowrap">Work Experience</h2>
           <div className="flex-1 h-px bg-border"></div>
         </div>
         <div className="space-y-6">

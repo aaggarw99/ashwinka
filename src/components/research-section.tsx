@@ -47,7 +47,7 @@ export function ResearchSection() {
     <section id="research" className="pb-20 bg-background">
       <ContentWrapper>
         <div className="flex items-center gap-4 mb-12">
-          <h2 className="text-4xl font-sans text-balance whitespace-nowrap">Research Experience</h2>
+          <h2 className="text-3xl sm:text-4xl font-sans text-balance sm:whitespace-nowrap">Research Experience</h2>
           <div className="flex-1 h-px bg-border"></div>
         </div>
         <div className="space-y-6">
